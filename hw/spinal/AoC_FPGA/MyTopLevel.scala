@@ -1,4 +1,4 @@
-package projectname
+package AoC_FPGA
 
 import spinal.core._
 
